@@ -42,7 +42,7 @@
 ## 14. Cuando se haya instalado correctamente el Moodle le daremos a continuar.
 ![](https://github.com/TupoJohn/UF4-A1-Instalacion-Moodle/blob/main/14.%20Cuando%20se%20haya%20instalado%20correctamente%20el%20Moodle%20le%20daremos%20a%20continuar..PNG)
 
-## 15. Tendremos que modificar obligatoriamente los ajustes generales como el nombre y la contraseña y añadir un mail.
+## 15. Finalmente tendremos que modificar obligatoriamente los ajustes generales como el nombre y la contraseña y añadir un mail.
 ![](https://github.com/TupoJohn/UF4-A1-Instalacion-Moodle/blob/main/15.%20Tendremos%20que%20modificar%20obligatoriamente%20los%20ajustes%20generales%20como%20el%20nombre%20y%20la%20contrase%C3%B1a%20y%20a%C3%B1adir%20un%20mail..PNG)
 
 
